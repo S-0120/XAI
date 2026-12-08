@@ -15,6 +15,8 @@ Watch the XC-MD Demo to see how it actually works
 
 https://github.com/user-attachments/assets/ab0a9c4a-e67f-4f93-8f0a-e01e6ad2e0e1
 
+# Access our project through this link : https://huggingface.co/spaces/sheeesshhhh/XC-MD
+
 # Results
 | Platform | Dataset | Accuracy | AUC |
 |---|---|---|---|
